@@ -1,0 +1,169 @@
+.search-bar {
+  width: 100%;
+}
+
+.search-bar__input {
+  box-sizing: border-box;
+  color: inherit;
+  font-family: inherit;
+  font-weight: inherit;
+  border: 1px solid #e1e7ed;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.search-bar__input::placeholder {
+  color: #3d4e61;
+}
+
+.search-bar__form--big, .search-bar__form--small {
+  margin-top: 20px;
+}
+
+.search-bar__input--big {
+  letter-spacing: 0%;
+  background-image: url("Search.f4d21c8a.svg");
+  background-position: 26px 25px;
+  background-repeat: no-repeat;
+  background-size: 19px;
+  height: 70px;
+  padding-left: 62px;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 100%;
+  box-shadow: 0 1px 8px #3d4e611a;
+}
+
+.search-bar__input--big:hover {
+  box-shadow: 0 3px 8px #3d4e6133;
+}
+
+.search-bar__input--big:focus {
+  text-shadow: 0 4px 4px #00000040;
+  background: linear-gradient(#fff 0%, #f6f6f7 100%);
+}
+
+.search-bar__input--small {
+  background-image: url("Search.f4d21c8a.svg");
+  background-position: 13px 15px;
+  background-repeat: no-repeat;
+  background-size: 11px;
+  height: 42px;
+  padding-left: 33px;
+  font-size: 14px;
+  font-weight: 300;
+  box-shadow: 0 1px 8px #3d4e611a;
+}
+
+.search-bar__input--small:hover {
+  box-shadow: 0 3px 8px #3d4e6133;
+}
+
+.search-bar__input--small:focus {
+  box-shadow: 0 4px 4px #00000040;
+}
+
+@font-face {
+  font-family: Avenir;
+  src: url("Avenir-Roman.dad2639c.eot");
+  src: local(Avenir Roman), local(Avenir-Roman), url("Avenir-Roman.dad2639c.eot#iefix") format("embedded-opentype"), url("Avenir-Roman.ac9abfa0.woff2") format("woff2"), url("Avenir-Roman.d603f1b4.woff") format("woff"), url("Avenir-Roman.e7187205.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: Avenir;
+  src: url("Avenir-Light.bf9f4158.eot");
+  src: local(Avenir Light), local(Avenir-Light), url("Avenir-Light.bf9f4158.eot#iefix") format("embedded-opentype"), url("Avenir-Light.ae7b43ec.woff2") format("woff2"), url("Avenir-Light.0b431ca1.woff") format("woff"), url("Avenir-Light.9f7528d5.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: Avenir Book;
+  src: url("Avenir-BookOblique.2c5ed738.eot");
+  src: local(Avenir Book Oblique), local(Avenir-BookOblique), url("Avenir-BookOblique.2c5ed738.eot#iefix") format("embedded-opentype"), url("Avenir-BookOblique.8011ad89.woff2") format("woff2"), url("Avenir-BookOblique.cb710153.woff") format("woff"), url("Avenir-BookOblique.ad6b8249.ttf") format("truetype");
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: Avenir Black Oblique;
+  src: url("Avenir-BlackOblique.a7227f9b.eot");
+  src: local(Avenir Black Oblique), local(Avenir-BlackOblique), url("Avenir-BlackOblique.a7227f9b.eot#iefix") format("embedded-opentype"), url("Avenir-BlackOblique.804f5cca.woff2") format("woff2"), url("Avenir-BlackOblique.d310c996.woff") format("woff"), url("Avenir-BlackOblique.ff674d2a.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: Avenir;
+  src: url("Avenir-Heavy.f29aa5e0.eot");
+  src: local(Avenir Heavy), local(Avenir-Heavy), url("Avenir-Heavy.f29aa5e0.eot#iefix") format("embedded-opentype"), url("Avenir-Heavy.2968819e.woff2") format("woff2"), url("Avenir-Heavy.f6475fc1.woff") format("woff"), url("Avenir-Heavy.83dca21b.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: Avenir;
+  src: url("Avenir-HeavyOblique.e17cff53.eot");
+  src: local(Avenir Heavy Oblique), local(Avenir-HeavyOblique), url("Avenir-HeavyOblique.e17cff53.eot#iefix") format("embedded-opentype"), url("Avenir-HeavyOblique.6ddb982c.woff2") format("woff2"), url("Avenir-HeavyOblique.dea45cc7.woff") format("woff"), url("Avenir-HeavyOblique.bf7bb4b3.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: Avenir;
+  src: url("Avenir-MediumOblique.83aca2d5.eot");
+  src: local(Avenir Medium Oblique), local(Avenir-MediumOblique), url("Avenir-MediumOblique.83aca2d5.eot#iefix") format("embedded-opentype"), url("Avenir-MediumOblique.6205aa1c.woff2") format("woff2"), url("Avenir-MediumOblique.5648135e.woff") format("woff"), url("Avenir-MediumOblique.e61bd93f.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: Avenir;
+  src: url("Avenir-LightOblique.be4edebf.eot");
+  src: local(Avenir Light Oblique), local(Avenir-LightOblique), url("Avenir-LightOblique.be4edebf.eot#iefix") format("embedded-opentype"), url("Avenir-LightOblique.769de353.woff2") format("woff2"), url("Avenir-LightOblique.6777567e.woff") format("woff"), url("Avenir-LightOblique.7feee8d3.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: Avenir Book;
+  src: url("Avenir-Book.6f26d733.eot");
+  src: local(Avenir Book), local(Avenir-Book), url("Avenir-Book.6f26d733.eot#iefix") format("embedded-opentype"), url("Avenir-Book.360f9da4.woff2") format("woff2"), url("Avenir-Book.31d268e6.woff") format("woff"), url("Avenir-Book.9c754887.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: Avenir;
+  src: url("Avenir-Black.86f502dd.eot");
+  src: local(Avenir Black), local(Avenir-Black), url("Avenir-Black.86f502dd.eot#iefix") format("embedded-opentype"), url("Avenir-Black.bc23c94d.woff2") format("woff2"), url("Avenir-Black.5808ee84.woff") format("woff"), url("Avenir-Black.a9e389a9.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: Avenir;
+  src: url("Avenir-Oblique.1c516cf6.eot");
+  src: local(Avenir Oblique), local(Avenir-Oblique), url("Avenir-Oblique.1c516cf6.eot#iefix") format("embedded-opentype"), url("Avenir-Oblique.cac013f8.woff2") format("woff2"), url("Avenir-Oblique.f11f5922.woff") format("woff"), url("Avenir-Oblique.7d366a43.ttf") format("truetype");
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: Avenir;
+  src: url("Avenir-Medium.e8552b58.eot");
+  src: local(Avenir Medium), local(Avenir-Medium), url("Avenir-Medium.e8552b58.eot#iefix") format("embedded-opentype"), url("Avenir-Medium.52932264.woff2") format("woff2"), url("Avenir-Medium.95e8c3d9.woff") format("woff"), url("Avenir-Medium.eb04d46f.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+.body {
+  color: #3d4e61;
+  margin: 0;
+  padding: 0 8px;
+  font-family: Avenir Book, sans-serif;
+  font-weight: 300;
+}
+/*# sourceMappingURL=index.4ee4707b.css.map */
